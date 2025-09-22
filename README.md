@@ -1,4 +1,4 @@
-# Seasonality-Analysis-and-Forecasting-of-SOFR-Fix
+# Seasonality-Analysis and Forecasting of SOFR-Fix
 This project provides a comprehensive analysis of the Secured Overnight Financing Rate (SOFR), including an examination of its seasonal patterns and the development of forecasting models.
 
 ### What is SOFR?
@@ -58,6 +58,7 @@ A Long Short-Term Memory (LSTM) based neural network was constructed to capture 
   <img width="1670" height="862" alt="image" src="https://github.com/user-attachments/assets/3d960057-7a96-422c-946b-ed3eba677478" />
 
 
+
 **Performance Metrics**:
 The model was trained and evaluated, yielding the following performance on the validation and test sets:
 
@@ -68,4 +69,4 @@ The model was trained and evaluated, yielding the following performance on the v
 | **Mean Absolute Percentage Error (MAPE)** | 1.02% | 1.42% |
 | **R-squared (R²)** | 0.7854 | 0.9631 |
 
-The high R² value on the test set indicates a strong predictive capability, demonstrating the model's effectiveness in forecasting the SOFR Fix.
+The high R² score on the test set indicates a strong predictive capability, demonstrating the model's effectiveness in forecasting the SOFR Fix.
